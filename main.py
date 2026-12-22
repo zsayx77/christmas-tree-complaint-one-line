@@ -1,10 +1,17 @@
-"""One line from the Christmas tree on Christmas morning."""
+"""One line from the Christmas tree on Christmas morning.
+
+The tree has stood at attention for three weeks under ornaments,
+lights and a star. Its single complaint turns on the one detail
+everyone in the room has been watching without understanding:
+the blinking.
+"""
 
 import os
 
 LINE = (
-    "I have held your ornaments, lights, and star for three weeks, "
-    "and this morning I would like a little rest too."
+    "Three weeks I've held your ornaments, lights, and star "
+    "without once blinking \u2014 that blinking was the lights, "
+    "spelling 'help' in Morse."
 )
 
 
